@@ -1,0 +1,100 @@
+{
+  "next_article_id": 5,
+  "next_comment_id": 4,
+  "articles": [
+    {
+      "id": 4,
+      "title": "Three cat",
+      "text": "Cats and mini cats",
+      "category": "news",
+      "language": "en",
+      "url": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrTaLIrwCF4tJMi430_zU-yBFGy1yE2EdLI61xuNUDrw&s=10",
+      "author": "Admin",
+      "source": "User article",
+      "created_at": "2026-07-07T18:07:23+00:00",
+      "likes": 1,
+      "saves": 1,
+      "views": 0,
+      "rating_sum": 5,
+      "rating_count": 1,
+      "comments_count": 0,
+      "status": "published"
+    },
+    {
+      "id": 1,
+      "title": "AI-powered search for multilingual content",
+      "text": "This demo project aggregates articles and provides simple semantic search over multilingual content.",
+      "category": "ai",
+      "language": "en",
+      "url": "https://example.com/ai-search",
+      "image_url": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
+      "author": "System",
+      "created_at": "2026-07-07T18:05:28+00:00",
+      "source": "Local demo",
+      "likes": 1,
+      "saves": 1,
+      "views": 0,
+      "rating_sum": 0,
+      "rating_count": 0,
+      "comments_count": 0,
+      "status": "deleted"
+    },
+    {
+      "id": 2,
+      "title": "Flask backend architecture basics",
+      "text": "The backend exposes REST endpoints for health checks, search, article lists, settings and statistics.",
+      "category": "technology",
+      "language": "en",
+      "url": "https://example.com/flask-architecture",
+      "image_url": "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1200&q=80",
+      "author": "System",
+      "created_at": "2026-07-07T18:05:28+00:00",
+      "source": "Local demo",
+      "likes": 0,
+      "saves": 0,
+      "views": 0,
+      "rating_sum": 0,
+      "rating_count": 0,
+      "comments_count": 0,
+      "status": "published"
+    },
+    {
+      "id": 3,
+      "title": "React frontend for search results",
+      "text": "The frontend is built with React and TypeScript and displays search results from the backend API.",
+      "category": "technology",
+      "language": "en",
+      "url": "https://example.com/react-frontend",
+      "image_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "author": "System",
+      "created_at": "2026-07-07T18:05:28+00:00",
+      "source": "Local demo",
+      "likes": 0,
+      "saves": 0,
+      "views": 0,
+      "rating_sum": 0,
+      "rating_count": 0,
+      "comments_count": 0,
+      "status": "published"
+    }
+  ],
+  "comments": [
+    {
+      "id": 2,
+      "article_id": 4,
+      "author": "Арсен",
+      "text": "Ярмак А",
+      "created_at": "2026-07-07T18:08:02+00:00",
+      "likes": 1
+    },
+    {
+      "id": 3,
+      "article_id": 4,
+      "author": "Джарик",
+      "text": "Привет",
+      "created_at": "2026-07-07T18:08:17+00:00",
+      "likes": 1
+    }
+  ]
+}
